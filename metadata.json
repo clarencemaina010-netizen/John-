@@ -1,0 +1,6 @@
+{
+  "name": "3D Football — Penalty & Match",
+  "description": "Interactive 3D stadium penalty shootout and 90-minute match football game with curve physics, goalkeeper dives, and broadcast camera angles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
